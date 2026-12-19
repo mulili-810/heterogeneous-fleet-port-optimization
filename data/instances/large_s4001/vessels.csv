@@ -1,0 +1,11 @@
+vessel_id,vessel_type,capacity,design_draft,fixed_voyage_cost,cost_per_km
+V1,light,86.4,4.4,720.0,2.5527
+V2,light,86.4,4.4,720.0,2.5522
+V3,light,86.4,4.4,720.0,2.5697
+V4,heavy,153.6,7.2,1080.0,3.5679
+V5,heavy,153.6,7.2,1080.0,3.3359
+V6,heavy,153.6,7.2,1080.0,3.5984
+V7,medium,120.0,5.8,900.0,3.1419
+V8,medium,120.0,5.8,900.0,2.9599
+V9,medium,120.0,5.8,900.0,2.9405
+V10,medium,120.0,5.8,900.0,2.8956

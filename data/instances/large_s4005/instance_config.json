@@ -1,0 +1,42 @@
+{
+  "instance_name": "large_s4005",
+  "scale": "large",
+  "seed": 4005,
+  "version": "deepen-v2",
+  "safety_margin": 0.5,
+  "params": {
+    "n_sources": 50,
+    "m": 13,
+    "K": 10,
+    "Q": 120,
+    "pressure": 0.8,
+    "nodes": 100,
+    "variant": 16
+  },
+  "validation": {
+    "total_demand": 960.0,
+    "total_fleet_capacity": 1200.0,
+    "total_port_capacity": 1368.919,
+    "capacity_pressure": 0.8,
+    "n_ports": 13,
+    "n_sources": 50,
+    "n_vessels": 10,
+    "n_waterway_nodes": 100,
+    "n_waterway_edges": 104,
+    "eligible_vessel_counts": {
+      "P1": 10,
+      "P2": 10,
+      "P3": 10,
+      "P4": 10,
+      "P5": 10,
+      "P6": 10,
+      "P7": 10,
+      "P8": 10,
+      "P9": 10,
+      "P10": 10,
+      "P11": 7,
+      "P12": 7,
+      "P13": 7
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "instance_name": "xlarge_s5001",
+  "scale": "xlarge",
+  "seed": 5001,
+  "version": "deepen-v2",
+  "safety_margin": 0.5,
+  "params": {
+    "n_sources": 72,
+    "m": 16,
+    "K": 12,
+    "Q": 140,
+    "pressure": 0.82,
+    "nodes": 150,
+    "variant": 12
+  },
+  "validation": {
+    "total_demand": 1377.6,
+    "total_fleet_capacity": 1680.0,
+    "total_port_capacity": 1946.014,
+    "capacity_pressure": 0.82,
+    "n_ports": 16,
+    "n_sources": 72,
+    "n_vessels": 12,
+    "n_waterway_nodes": 150,
+    "n_waterway_edges": 155,
+    "eligible_vessel_counts": {
+      "P1": 12,
+      "P2": 12,
+      "P3": 12,
+      "P4": 12,
+      "P5": 12,
+      "P6": 12,
+      "P7": 12,
+      "P8": 12,
+      "P9": 12,
+      "P10": 12,
+      "P11": 12,
+      "P12": 12,
+      "P13": 8,
+      "P14": 8,
+      "P15": 8,
+      "P16": 8
+    }
+  }
+}

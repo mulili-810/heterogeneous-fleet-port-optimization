@@ -1,0 +1,123 @@
+{
+  "instance": "small_s2008",
+  "scale": "small",
+  "passed": true,
+  "n_checks": 19,
+  "n_passed": 19,
+  "checks": [
+    {
+      "check": "P01_gateway_unique",
+      "passed": true,
+      "detail": "gateway=PG, node=N0"
+    },
+    {
+      "check": "P02_port_node_binding",
+      "passed": true,
+      "detail": "ports=6, duplicated=0"
+    },
+    {
+      "check": "P03_source_service_nonempty",
+      "passed": true,
+      "detail": "uncovered=0"
+    },
+    {
+      "check": "P04_port_reachable",
+      "passed": true,
+      "detail": "unreachable=[]"
+    },
+    {
+      "check": "P05_source_within_vessel",
+      "passed": true,
+      "detail": "max_source=46.447, max_vessel=102.400"
+    },
+    {
+      "check": "P06_fleet_capacity",
+      "passed": true,
+      "detail": "demand=224.000, fleet=320.000"
+    },
+    {
+      "check": "P07_port_capacity",
+      "passed": true,
+      "detail": "demand=224.000, ports=330.162"
+    },
+    {
+      "check": "P08_distance_matrix_consistent",
+      "passed": true,
+      "detail": "max_abs_error=5.684e-14 at ('PG', 'P4')"
+    },
+    {
+      "check": "P09_pressure_target",
+      "passed": true,
+      "detail": "target=0.70, actual=0.7000"
+    },
+    {
+      "check": "P10_no_single_port_degeneracy",
+      "passed": true,
+      "detail": "max_ports_per_route=3, multi_port_rate=0.500"
+    },
+    {
+      "check": "P11_seed_reproducible",
+      "passed": true,
+      "detail": "regenerated fingerprint identical"
+    },
+    {
+      "check": "P12_constructible_feasible",
+      "passed": true,
+      "detail": "feasible=True, cost=16455.235, violation=0"
+    },
+    {
+      "check": "P13_tiny_manual_check",
+      "passed": true,
+      "detail": "sources=12/12, ports=6/6, vessels=4/4, nodes=30/30"
+    },
+    {
+      "check": "D14_port_draft_eligible",
+      "passed": true,
+      "detail": "ports_without_vessel=[]"
+    },
+    {
+      "check": "D15_depth_filter_consistent",
+      "passed": true,
+      "detail": "violation=None"
+    },
+    {
+      "check": "D16_vessel_roundtrip",
+      "passed": true,
+      "detail": "vessels=[]"
+    },
+    {
+      "check": "D17_heterogeneity_effective",
+      "passed": true,
+      "detail": "capacity_levels=3, draft_levels=3, cost_levels=4"
+    },
+    {
+      "check": "D18_triple_port_structure",
+      "passed": true,
+      "detail": "not required for tiny/small"
+    },
+    {
+      "check": "D19_multi_solution_structure",
+      "passed": true,
+      "detail": "distinct_feasible_structures=3"
+    }
+  ],
+  "structure": {
+    "n_routes": 4,
+    "open_ports": 6,
+    "multi_port_rate": 0.5,
+    "triple_port_rate": 0.25,
+    "avg_ports_per_route": 1.5,
+    "max_ports_per_route": 3,
+    "n_feasible_triples": 3,
+    "order_gain_share": 0.38732751784298186,
+    "vessels_used": 4
+  },
+  "summary": {
+    "total_demand": 224.0,
+    "total_fleet_capacity": 320.0,
+    "total_port_capacity": 330.162,
+    "pressure": 0.7,
+    "n_waterway_nodes": 30,
+    "n_waterway_edges": 32
+  }
+}

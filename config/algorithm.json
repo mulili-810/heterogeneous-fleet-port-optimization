@@ -1,0 +1,30 @@
+{
+  "Pymoo-GA": {
+    "pop_size": 40,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.18
+  },
+  "GA-ALNS-LS": {
+    "pop_size": 40,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.18,
+    "alns_probability": 0.85,
+    "remove_fraction": 0.22,
+    "reaction": 0.2,
+    "segment_length": 40,
+    "cooling": 0.995,
+    "initial_temperature_ratio": 0.012,
+    "ls_every": 6,
+    "ls_individuals": 2,
+    "ls_budget": 220
+  },
+  "common": {
+    "safety_margin_m": 0.5,
+    "safety_margin_sensitivity_m": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "sensitivity_fes": 10000
+  }
+}

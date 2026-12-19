@@ -1,0 +1,10 @@
+{
+  "fes": {
+    "tiny": 3000,
+    "small": 12000,
+    "medium": 16000,
+    "large": 26000,
+    "xlarge": 40000
+  },
+  "runs_per_algorithm_instance": 20
+}

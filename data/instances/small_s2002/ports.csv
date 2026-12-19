@@ -1,0 +1,8 @@
+port_id,port_name,waterway_node,is_gateway,open_cost,capacity,handling_cost_per_unit,service_radius,max_draft
+PG,门户港,N0,True,0,inf,0,9999,11.0
+P1,候选港1,N2,False,672.882,43.094,4.167,84.45,10.571
+P2,候选港2,N6,False,559.693,46.696,7.655,67.23,10.692
+P3,候选港3,N8,False,541.372,47.767,6.822,91.02,10.625
+P4,候选港4,N14,False,627.24,40.604,4.022,99.68,5.0
+P5,候选港5,N17,False,799.613,61.943,6.73,68.73,10.6
+P6,候选港6,T0_1,False,774.511,51.664,7.858,84.71,6.55

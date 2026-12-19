@@ -1,0 +1,39 @@
+{
+  "instance_name": "medium_s3004",
+  "scale": "medium",
+  "seed": 3004,
+  "version": "deepen-v2",
+  "safety_margin": 0.5,
+  "params": {
+    "n_sources": 28,
+    "m": 10,
+    "K": 6,
+    "Q": 100,
+    "pressure": 0.75,
+    "nodes": 60,
+    "variant": 0
+  },
+  "validation": {
+    "total_demand": 450.0,
+    "total_fleet_capacity": 600.0,
+    "total_port_capacity": 639.063,
+    "capacity_pressure": 0.75,
+    "n_ports": 10,
+    "n_sources": 28,
+    "n_vessels": 6,
+    "n_waterway_nodes": 60,
+    "n_waterway_edges": 63,
+    "eligible_vessel_counts": {
+      "P1": 6,
+      "P2": 6,
+      "P3": 6,
+      "P4": 6,
+      "P5": 6,
+      "P6": 6,
+      "P7": 6,
+      "P8": 6,
+      "P9": 2,
+      "P10": 2
+    }
+  }
+}

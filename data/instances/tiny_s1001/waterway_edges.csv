@@ -1,0 +1,17 @@
+edge_id,from_node,to_node,distance,navigable,direction,min_water_depth
+E1,N0,N1,26.521,True,bidirectional,11.107
+E2,N1,N2,19.043,True,bidirectional,11.107
+E3,N2,N3,19.208,True,bidirectional,11.2
+E4,N3,N4,19.829,True,bidirectional,11.081
+E5,N4,N5,19.048,True,bidirectional,11.081
+E6,N5,N6,26.956,True,bidirectional,11.179
+E7,N6,N7,25.791,True,bidirectional,11.179
+E8,N7,N8,19.042,True,bidirectional,11.2
+E9,N8,N9,19.001,True,bidirectional,11.151
+E10,N9,N10,20.745,True,bidirectional,11.151
+E11,N3,T0_0,36.736,True,bidirectional,8.06
+E12,T0_0,T0_1,40.52,True,bidirectional,5.45
+E13,N6,T1_0,32.911,True,bidirectional,8.188
+E14,T1_0,T1_1,36.302,True,bidirectional,5.4
+E15,T0_1,N6,105.09,True,bidirectional,5.0
+E16,T1_1,N9,65.843,True,bidirectional,5.0

@@ -1,0 +1,35 @@
+{
+  "instance_name": "small_s2008",
+  "scale": "small",
+  "seed": 2008,
+  "version": "deepen-v2",
+  "safety_margin": 0.5,
+  "params": {
+    "n_sources": 12,
+    "m": 6,
+    "K": 4,
+    "Q": 80,
+    "pressure": 0.7,
+    "nodes": 30,
+    "variant": 0
+  },
+  "validation": {
+    "total_demand": 224.0,
+    "total_fleet_capacity": 320.0,
+    "total_port_capacity": 330.162,
+    "capacity_pressure": 0.7,
+    "n_ports": 6,
+    "n_sources": 12,
+    "n_vessels": 4,
+    "n_waterway_nodes": 30,
+    "n_waterway_edges": 32,
+    "eligible_vessel_counts": {
+      "P1": 4,
+      "P2": 4,
+      "P3": 4,
+      "P4": 4,
+      "P5": 4,
+      "P6": 1
+    }
+  }
+}

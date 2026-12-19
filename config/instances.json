@@ -1,0 +1,18 @@
+{
+  "instances": [
+    {"scale": "tiny", "seed": 1001},
+    {"scale": "small", "seed": 2001}, {"scale": "small", "seed": 2002},
+    {"scale": "small", "seed": 2003}, {"scale": "small", "seed": 2004},
+    {"scale": "small", "seed": 2005}, {"scale": "small", "seed": 2006},
+    {"scale": "small", "seed": 2007}, {"scale": "small", "seed": 2008},
+    {"scale": "medium", "seed": 3001}, {"scale": "medium", "seed": 3002},
+    {"scale": "medium", "seed": 3003}, {"scale": "medium", "seed": 3004},
+    {"scale": "medium", "seed": 3005}, {"scale": "medium", "seed": 3006},
+    {"scale": "medium", "seed": 3007}, {"scale": "medium", "seed": 3008},
+    {"scale": "large", "seed": 4001}, {"scale": "large", "seed": 4002},
+    {"scale": "large", "seed": 4003}, {"scale": "large", "seed": 4004},
+    {"scale": "large", "seed": 4005}, {"scale": "large", "seed": 4006},
+    {"scale": "large", "seed": 4007}, {"scale": "large", "seed": 4008},
+    {"scale": "xlarge", "seed": 5001, "stress": true}
+  ]
+}
